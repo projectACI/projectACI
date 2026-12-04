@@ -70,7 +70,7 @@
 <h2 align="center">📚 Документация</h2>
 
 <p align="center">
-  Заметки и гайды собраны в <a href="https://github.com/projectACI/projectACI-docs"><b>GitBook</b></a>:
+  Заметки и гайды собраны в <a href="https://projectaci.github.io/projectACI-docs/"><b>GitBook</b></a>:
   быстрый старт, структура репозиториев, ответы на частые вопросы и правила сообщества.
 </p>
 
